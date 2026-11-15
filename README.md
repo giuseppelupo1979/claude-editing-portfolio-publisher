@@ -1,3 +1,10 @@
+> [!IMPORTANT]
+> **Repository archiviato.** Questa skill è stata sostituita da
+> [`fotografia`](https://github.com/giuseppelupo1979/claude-skill-fotografia), che unisce
+> critica della singola fotografia, confronto fra due ed editing di portfolio in una sola
+> skill, con le misure corrette e il manuale d'uso. Non riceve più aggiornamenti:
+> installa quella nuova e disinstalla questa.
+
 # editing-portfolio-publisher
 
 Fork autonomo di
